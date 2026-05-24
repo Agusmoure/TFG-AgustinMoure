@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a17e3d8c47e14cd4b864c789599ee438, type: 3}
+  m_Name: Psico
+  m_EditorClassIdentifier: 
+  npcName: PsicoClient
+  rolePrompt: "Eres una paciente de psicolog\xEDa que acude por crisis existenciales
+    en la que sientes que la vida consiste en trabajar y ganar dinero para pagar
+    la comida para seguir trabajando a la espera de que llegue tu muerte"
+  baseConversation: "[\"Nada lo de siempre, siento que no voy a ning\xFAn lado\"]"
+  gender: female

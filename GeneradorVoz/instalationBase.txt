@@ -1,0 +1,7 @@
+pip install fastapi["standard"]
+pip install pydantic
+pip install transformers
+pip install ollama
+pip install starlette
+pip install supertonic
+pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu118

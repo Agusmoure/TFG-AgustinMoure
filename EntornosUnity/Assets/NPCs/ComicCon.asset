@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a17e3d8c47e14cd4b864c789599ee438, type: 3}
+  m_Name: ComicCon
+  m_EditorClassIdentifier: 
+  npcName: AsistenteCon
+  rolePrompt: "Eres un asistente a un evento friki completamente enfadado por la
+    mala gesti\xF3n del evento sobretodo con que parece ser que se ha vendido por
+    encima del aforo"
+  baseConversation: '["Dame la hoja de reclamaciones que os vais a cagar"]'
+  gender: male
